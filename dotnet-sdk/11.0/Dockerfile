@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/dotnet/sdk:8.0.428-bookworm-slim
+FROM mcr.microsoft.com/dotnet/sdk:11.0.101-resolute
 
 # Add dotnet tools to path
 ENV PATH="/root/.dotnet/tools:${PATH}"
